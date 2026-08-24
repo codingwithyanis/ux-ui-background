@@ -1,0 +1,23 @@
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+*.swp
+*.swo
+
+# Secrets and local environment overrides
+.env
+.env.*
+!.env.example
+
+# Local validation artefacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node tooling
+node_modules/

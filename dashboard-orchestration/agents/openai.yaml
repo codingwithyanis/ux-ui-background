@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dashboard Orchestration"
+  short_description: "Design decision-ready senior dashboards"
+  default_prompt: "Use $dashboard-orchestration to design a decision-ready dashboard for this product."

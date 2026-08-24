@@ -1,0 +1,4 @@
+interface:
+  display_name: "UX Psychology"
+  short_description: "Design ethical psychology-informed UX flows"
+  default_prompt: "Use $ux-psychology to improve this onboarding or conversion flow with ethical behavioral principles."

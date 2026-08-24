@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI/UX Foundations"
+  short_description: "Apply Kole Jain UI and UX concepts"
+  default_prompt: "Use $ui-ux-foundations to design or review this interface using Kole Jain’s UI/UX concepts."

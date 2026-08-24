@@ -1,0 +1,7 @@
+# Keep Markdown and configuration files consistent across platforms.
+* text=auto eol=lf
+
+# Font archives are binary assets and must not be line-normalized.
+*.zip binary
+*.otf binary
+*.ttf binary
