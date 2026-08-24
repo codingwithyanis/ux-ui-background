@@ -10,6 +10,29 @@ Collection of Codex skills for designing decision-ready dashboards, polished pro
 | `ui-ux-foundations` | General UI/UX design and review: product reasoning, visual hierarchy, layout, typography, color systems, SaaS patterns, and design systems. |
 | `ux-psychology` | Ethical onboarding, activation, conversion, retention, upgrade, and pricing flows. |
 
+## Install with `npx` (all supported agents)
+
+Install every skill globally for every supported agent detected by the
+[`skills` CLI](https://github.com/vercel-labs/skills), including Codex, Claude
+Code, Cursor, Gemini CLI, and GitHub Copilot:
+
+```sh
+npx skills@latest add codingwithyanis/ux-ui-background -g --all -y
+```
+
+To install globally for only Codex and Claude Code:
+
+```sh
+npx skills@latest add codingwithyanis/ux-ui-background -g \
+  -a codex -a claude-code -y
+```
+
+`-g` installs into the user-level directory for each agent, making the skills
+available from every local project. Omit `-g` to install at project scope.
+
+If the repository is private, authenticate Git access on the target machine and
+pass a standard Git SSH URL instead of the GitHub shorthand.
+
 ## Use locally with Codex
 
 Copy the desired skill folders into your Codex skills directory:
